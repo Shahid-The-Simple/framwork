@@ -24,7 +24,9 @@ public void validateLogin() throws InterruptedException {
 		boolean isAdminTabVisible = home.VisbileAdminTab();
 		assert isAdminTabVisible : "Admin tab is not visible, login might have failed.";
 		System.out.println("Login successful, Admin tab is visible.");
-		home.logout();	
+		home.logout();
+		//Test
+		
 		//wait(2000);
 	}}
 	
